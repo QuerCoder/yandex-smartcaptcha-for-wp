@@ -1,0 +1,12 @@
+.qc-ysc {
+	min-width: 0;
+	width: 100%;
+}
+
+.qc-ysc-widget {
+	min-height: 100px;
+}
+
+.qc-ysc-status:not(:empty) {
+	margin-top: 0.5em;
+}

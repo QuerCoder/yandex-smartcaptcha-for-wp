@@ -1,0 +1,114 @@
+# Copyright (C) 2026 QuerCoder
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-18T18:55:05+00:00\n"
+"Project-Id-Version: QuerCoder CAPTCHA for Yandex SmartCaptcha 1.1.0\n"
+"X-Domain: quercoder-captcha-for-yandex-smartcaptcha\n"
+
+#. Plugin Name of the plugin
+#: quercoder-captcha-for-yandex-smartcaptcha.php:3
+msgid "QuerCoder CAPTCHA for Yandex SmartCaptcha"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: quercoder-captcha-for-yandex-smartcaptcha.php:4
+msgid "https://github.com/QuerCoder/yandex-smartcaptcha-for-wp"
+msgstr ""
+
+#. Description of the plugin
+#: quercoder-captcha-for-yandex-smartcaptcha.php:5
+msgid "Adds Yandex SmartCaptcha to Contact Form 7, Elementor Pro, WPForms, Fluent Forms, and Ninja Forms."
+msgstr ""
+
+#. Author of the plugin
+#: quercoder-captcha-for-yandex-smartcaptcha.php:9
+msgid "QuerCoder"
+msgstr ""
+
+#. Author URI of the plugin
+#: quercoder-captcha-for-yandex-smartcaptcha.php:10
+msgid "https://github.com/QuerCoder"
+msgstr ""
+
+#: includes/settings.php:22
+msgid "Settings"
+msgstr ""
+
+#: includes/settings.php:43
+msgid "Client key"
+msgstr ""
+
+#: includes/settings.php:51
+msgid "Server key"
+msgstr ""
+
+#: includes/settings.php:73
+msgid "Enter the matching server key when setting or changing the client key."
+msgstr ""
+
+#: includes/settings.php:89
+msgid "Clear the client key and save to remove both keys."
+msgstr ""
+
+#: includes/settings.php:99
+msgid "A server key is saved. Leave this field empty to keep it."
+msgstr ""
+
+#: includes/settings.php:101
+msgid "Enter the server key from Yandex Cloud."
+msgstr ""
+
+#: includes/settings.php:115
+msgid "Create a CAPTCHA and get your keys in Yandex Cloud"
+msgstr ""
+
+#: includes/settings.php:124
+msgid "Protect a form"
+msgstr ""
+
+#: includes/settings.php:126
+msgid "Contact Form 7"
+msgstr ""
+
+#: includes/settings.php:126
+msgid "Add this form-tag before the submit button."
+msgstr ""
+
+#: includes/settings.php:127
+msgid "Elementor Pro"
+msgstr ""
+
+#: includes/settings.php:127
+msgid "In the Form widget, add a field of type Yandex SmartCaptcha. Put it on the last step of a multi-step form."
+msgstr ""
+
+#: includes/settings.php:128
+msgid "Add the Yandex SmartCaptcha field in the form builder and save the form."
+msgstr ""
+
+#: includes/smartcaptcha.php:21
+msgid "SmartCaptcha is temporarily unavailable. Please try again later."
+msgstr ""
+
+#: includes/smartcaptcha.php:25
+msgid "Please complete the SmartCaptcha check."
+msgstr ""
+
+#: includes/smartcaptcha.php:60
+msgid "SmartCaptcha could not verify your response. Please complete the check again."
+msgstr ""
+
+#: includes/smartcaptcha.php:118
+msgid "Enable JavaScript to complete SmartCaptcha."
+msgstr ""
+
+#: quercoder-captcha-for-yandex-smartcaptcha.php:28
+msgid "Deactivate Yandex SmartCaptcha for WP 1.0.0 to use QuerCoder CAPTCHA for Yandex SmartCaptcha."
+msgstr ""
