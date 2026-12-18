@@ -1,12 +1,12 @@
-.qc-ysc {
+.ysc-form-captcha {
 	min-width: 0;
 	width: 100%;
 }
 
-.qc-ysc-widget {
+.ysc-form-captcha-widget {
 	min-height: 100px;
 }
 
-.qc-ysc-status:not(:empty) {
+.ysc-form-captcha-status:not(:empty) {
 	margin-top: 0.5em;
 }

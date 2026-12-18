@@ -10,32 +10,32 @@ msgstr ""
 "Last-Translator: QuerCoder <vladfank@gmail.com>\n"
 "MIME-Version: 1.0\n"
 "PO-Revision-Date: 2026-12-18 00:00+0000\n"
-"POT-Creation-Date: 2026-12-18T18:55:05+00:00\n"
-"Project-Id-Version: QuerCoder CAPTCHA for Yandex SmartCaptcha 1.1.0\n"
-"X-Domain: quercoder-captcha-for-yandex-smartcaptcha\n"
+"POT-Creation-Date: 2026-12-18T19:05:34+00:00\n"
+"Project-Id-Version: Spam Protection with Yandex SmartCaptcha 1.0.0\n"
+"X-Domain: spam-protection-with-yandex-smartcaptcha\n"
 
 #. Plugin Name of the plugin
-#: quercoder-captcha-for-yandex-smartcaptcha.php:3
-msgid "QuerCoder CAPTCHA for Yandex SmartCaptcha"
-msgstr "QuerCoder CAPTCHA for Yandex SmartCaptcha"
+#: spam-protection-with-yandex-smartcaptcha.php:3
+msgid "Spam Protection with Yandex SmartCaptcha"
+msgstr "Spam Protection with Yandex SmartCaptcha"
 
 #. Plugin URI of the plugin
-#: quercoder-captcha-for-yandex-smartcaptcha.php:4
+#: spam-protection-with-yandex-smartcaptcha.php:4
 msgid "https://github.com/QuerCoder/yandex-smartcaptcha-for-wp"
 msgstr "https://github.com/QuerCoder/yandex-smartcaptcha-for-wp"
 
 #. Description of the plugin
-#: quercoder-captcha-for-yandex-smartcaptcha.php:5
-msgid "Adds Yandex SmartCaptcha to Contact Form 7, Elementor Pro, WPForms, Fluent Forms, and Ninja Forms."
-msgstr "Добавляет Yandex SmartCaptcha в формы Contact Form 7, Elementor Pro, WPForms, Fluent Forms и Ninja Forms."
+#: spam-protection-with-yandex-smartcaptcha.php:5
+msgid "Protect WordPress forms with Yandex SmartCaptcha."
+msgstr "Защита форм WordPress с помощью Yandex SmartCaptcha."
 
 #. Author of the plugin
-#: quercoder-captcha-for-yandex-smartcaptcha.php:9
+#: spam-protection-with-yandex-smartcaptcha.php:9
 msgid "QuerCoder"
 msgstr "QuerCoder"
 
 #. Author URI of the plugin
-#: quercoder-captcha-for-yandex-smartcaptcha.php:10
+#: spam-protection-with-yandex-smartcaptcha.php:10
 msgid "https://github.com/QuerCoder"
 msgstr "https://github.com/QuerCoder"
 
@@ -111,6 +111,6 @@ msgstr "SmartCaptcha не смогла подтвердить ваш ответ.
 msgid "Enable JavaScript to complete SmartCaptcha."
 msgstr "Включите JavaScript, чтобы пройти проверку SmartCaptcha."
 
-#: quercoder-captcha-for-yandex-smartcaptcha.php:28
-msgid "Deactivate Yandex SmartCaptcha for WP 1.0.0 to use QuerCoder CAPTCHA for Yandex SmartCaptcha."
-msgstr "Чтобы использовать QuerCoder CAPTCHA for Yandex SmartCaptcha, деактивируйте Yandex SmartCaptcha for WP 1.0.0."
+#: spam-protection-with-yandex-smartcaptcha.php:38
+msgid "Deactivate the previous installation of this plugin to use Spam Protection with Yandex SmartCaptcha."
+msgstr "Чтобы использовать Spam Protection with Yandex SmartCaptcha, деактивируйте предыдущую сборку плагина."

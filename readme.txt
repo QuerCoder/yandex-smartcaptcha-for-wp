@@ -1,17 +1,17 @@
-=== QuerCoder CAPTCHA for Yandex SmartCaptcha ===
+=== Spam Protection with Yandex SmartCaptcha ===
 Tags: captcha, smartcaptcha, anti-spam, contact forms
 Requires at least: 6.8
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.1.0
+Stable tag: 1.0.0
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
 
-Adds Yandex SmartCaptcha to Contact Form 7, Elementor Pro, WPForms, Fluent Forms, and Ninja Forms.
+Protect WordPress forms with Yandex SmartCaptcha.
 
 == Description ==
 
-Add the visible Yandex SmartCaptcha widget to individual forms. A protected submission requires a verified one-time token for the public site URL configured in WordPress. Protected forms reject submissions if SmartCaptcha is unavailable.
+Add the visible Yandex SmartCaptcha widget to Contact Form 7, Elementor Pro, WPForms, Fluent Forms, and Ninja Forms. Each protected submission requires a valid one-time token for the site's public address.
 
 Maintained by QuerCoder (vladfank@gmail.com). [Source code and issue tracker](https://github.com/QuerCoder/yandex-smartcaptcha-for-wp)
 
@@ -35,15 +35,7 @@ The plugin uses [Yandex SmartCaptcha](https://yandex.cloud/en/services/smartcapt
 
 The host returned by SmartCaptcha must match your WordPress Site Address (URL) under Settings > General. A non-default port is also checked.
 
-= How do I upgrade from Yandex SmartCaptcha for WP 1.0.0? =
-
-Deactivate the old plugin before activating this release. Your keys and the existing Contact Form 7 and Elementor Pro field settings carry over.
-
 == Changelog ==
 
-= 1.1.0 =
-* Adds WPForms, Fluent Forms, and Ninja Forms fields.
-* Uses the name QuerCoder CAPTCHA for Yandex SmartCaptcha for the WordPress.org directory.
-
 = 1.0.0 =
-* Adds Contact Form 7 and Elementor Pro integrations.
+* Initial release with Contact Form 7, Elementor Pro, WPForms, Fluent Forms, and Ninja Forms support.

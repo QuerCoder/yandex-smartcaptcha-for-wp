@@ -7,11 +7,11 @@
 		return field;
 	});
 
-	document.addEventListener('qc-ysc-verified', (event) => {
+	document.addEventListener('ysc-form-captcha-verified', (event) => {
 		const input = event.target;
 		const prefix = 'nf-field-';
 		if (input.id.startsWith(prefix) && input.closest('.nf-form-cont')) {
-			nfRadio.channel('fields').request('remove:error', input.id.slice(prefix.length), 'qc-ysc-verification');
+			nfRadio.channel('fields').request('remove:error', input.id.slice(prefix.length), 'ysc-form-captcha-verification');
 		}
 	});
 
@@ -22,6 +22,6 @@
 
 		const formId = id ?? response?.data?.form_id;
 		const container = document.getElementById('nf-form-' + formId + '-cont');
-		container?.dispatchEvent(new Event('qc-ysc-reset', { bubbles: true }));
+		container?.dispatchEvent(new Event('ysc-form-captcha-reset', { bubbles: true }));
 	});
 })();

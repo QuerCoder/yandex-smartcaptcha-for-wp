@@ -1,9 +1,9 @@
 (() => {
 	'use strict';
 
-	const selector = '.qc-ysc';
+	const selector = '.ysc-form-captcha';
 	const widgets = new Map();
-	const readyCallback = 'qcYandexSmartCaptchaReady';
+	const readyCallback = 'yscFormCaptchaReady';
 	let loading;
 
 	function loadApi() {
@@ -62,8 +62,8 @@
 
 	async function render(element) {
 		const widget = {
-			input: element.querySelector('.qc-ysc-token'),
-			status: element.querySelector('.qc-ysc-status')
+			input: element.querySelector('.ysc-form-captcha-token'),
+			status: element.querySelector('.ysc-form-captcha-status')
 		};
 		widgets.set(element, widget);
 		clearToken(widget);
@@ -75,14 +75,14 @@
 			}
 
 			widget.api = api;
-			widget.id = api.render(element.querySelector('.qc-ysc-widget'), {
+			widget.id = api.render(element.querySelector('.ysc-form-captcha-widget'), {
 				sitekey: element.dataset.sitekey,
 				hl: element.dataset.language,
 				callback(token) {
 					if (!widget.failed) {
 						widget.input.value = token;
 						widget.status.textContent = '';
-						widget.input.dispatchEvent(new Event('qc-ysc-verified', { bubbles: true }));
+						widget.input.dispatchEvent(new Event('ysc-form-captcha-verified', { bubbles: true }));
 					}
 				}
 			});
@@ -132,7 +132,7 @@
 			}
 
 			if (widget?.input.value) {
-				const providerToken = element.querySelector('.qc-ysc-widget input[name="smart-token"]');
+				const providerToken = element.querySelector('.ysc-form-captcha-widget input[name="smart-token"]');
 				if (providerToken) {
 					providerToken.disabled = true;
 				}
@@ -142,7 +142,7 @@
 
 			event.preventDefault();
 			event.stopImmediatePropagation();
-			element.querySelector('.qc-ysc-status').textContent = widget?.failed
+			element.querySelector('.ysc-form-captcha-status').textContent = widget?.failed
 				? element.dataset.unavailable
 				: element.dataset.required;
 			element.scrollIntoView({ block: 'nearest' });
@@ -174,7 +174,7 @@
 	}
 
 	document.addEventListener('reset', (event) => resetFormWidgets(event.target), true);
-	document.addEventListener('qc-ysc-reset', (event) => resetFormWidgets(event.target));
+	document.addEventListener('ysc-form-captcha-reset', (event) => resetFormWidgets(event.target));
 
 	for (const name of ['fluentform_submission_success', 'fluentform_submission_failed']) {
 		document.addEventListener(name, (event) => {

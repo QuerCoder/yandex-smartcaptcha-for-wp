@@ -18,11 +18,11 @@ function is_configured(): bool {
 }
 
 function unavailable_message(): string {
-	return __( 'SmartCaptcha is temporarily unavailable. Please try again later.', 'quercoder-captcha-for-yandex-smartcaptcha' );
+	return __( 'SmartCaptcha is temporarily unavailable. Please try again later.', 'spam-protection-with-yandex-smartcaptcha' );
 }
 
 function required_message(): string {
-	return __( 'Please complete the SmartCaptcha check.', 'quercoder-captcha-for-yandex-smartcaptcha' );
+	return __( 'Please complete the SmartCaptcha check.', 'spam-protection-with-yandex-smartcaptcha' );
 }
 
 function verify_token( $token ): ?\WP_Error {
@@ -57,7 +57,7 @@ function verify_token( $token ): ?\WP_Error {
 	$status = $result['status'] ?? '';
 
 	if ( 'failed' === $status ) {
-		return new \WP_Error( 'rejected_token', __( 'SmartCaptcha could not verify your response. Please complete the check again.', 'quercoder-captcha-for-yandex-smartcaptcha' ) );
+		return new \WP_Error( 'rejected_token', __( 'SmartCaptcha could not verify your response. Please complete the check again.', 'spam-protection-with-yandex-smartcaptcha' ) );
 	}
 
 	$host = $result['host'] ?? '';
@@ -102,10 +102,10 @@ function widget_markup( string $input_name, string $input_id = '', string $input
 	$language = in_array( $locale, $languages, true ) ? $locale : 'en';
 
 	return sprintf(
-		'<div class="qc-ysc" data-sitekey="%1$s" data-language="%2$s" data-required="%3$s" data-unavailable="%4$s">
-			<div class="qc-ysc-widget"></div>
-			<input class="qc-ysc-token %6$s" type="hidden" name="%5$s" value="" %7$s/>
-			<div class="qc-ysc-status" role="status"></div>
+		'<div class="ysc-form-captcha" data-sitekey="%1$s" data-language="%2$s" data-required="%3$s" data-unavailable="%4$s">
+			<div class="ysc-form-captcha-widget"></div>
+			<input class="ysc-form-captcha-token %6$s" type="hidden" name="%5$s" value="" %7$s/>
+			<div class="ysc-form-captcha-status" role="status"></div>
 			<noscript>%8$s</noscript>
 		</div>',
 		esc_attr( $keys['client'] ),
@@ -115,6 +115,6 @@ function widget_markup( string $input_name, string $input_id = '', string $input
 		esc_attr( $input_name ),
 		esc_attr( $input_class ),
 		'' !== $input_id ? 'id="' . esc_attr( $input_id ) . '" ' : '',
-		esc_html__( 'Enable JavaScript to complete SmartCaptcha.', 'quercoder-captcha-for-yandex-smartcaptcha' )
+		esc_html__( 'Enable JavaScript to complete SmartCaptcha.', 'spam-protection-with-yandex-smartcaptcha' )
 	);
 }

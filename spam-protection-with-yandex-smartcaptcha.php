@@ -1,16 +1,16 @@
 <?php
 /**
- * Plugin Name: QuerCoder CAPTCHA for Yandex SmartCaptcha
+ * Plugin Name: Spam Protection with Yandex SmartCaptcha
  * Plugin URI: https://github.com/QuerCoder/yandex-smartcaptcha-for-wp
- * Description: Adds Yandex SmartCaptcha to Contact Form 7, Elementor Pro, WPForms, Fluent Forms, and Ninja Forms.
- * Version: 1.1.0
+ * Description: Protect WordPress forms with Yandex SmartCaptcha.
+ * Version: 1.0.0
  * Requires at least: 6.8
  * Requires PHP: 7.4
  * Author: QuerCoder
  * Author URI: https://github.com/QuerCoder
  * License: GPL-2.0-or-later
  * License URI: https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
- * Text Domain: quercoder-captcha-for-yandex-smartcaptcha
+ * Text Domain: spam-protection-with-yandex-smartcaptcha
  * Domain Path: /languages
  *
  * @package QuerCoder\YandexSmartCaptcha
@@ -21,18 +21,28 @@ namespace QuerCoder\YandexSmartCaptcha;
 
 defined( 'ABSPATH' ) || exit;
 
-const LEGACY_PLUGIN = 'yandex-smartcaptcha-for-wp/yandex-smartcaptcha-for-wp.php';
-if ( in_array( LEGACY_PLUGIN, (array) get_option( 'active_plugins' ), true ) || isset( get_site_option( 'active_sitewide_plugins', array() )[ LEGACY_PLUGIN ] ) ) {
+const PREVIOUS_PACKAGES = array(
+	'yandex-smartcaptcha-for-wp/yandex-smartcaptcha-for-wp.php',
+	'quercoder-captcha-for-yandex-smartcaptcha/quercoder-captcha-for-yandex-smartcaptcha.php',
+);
+
+if ( array_intersect(
+	PREVIOUS_PACKAGES,
+	array_merge(
+		(array) get_option( 'active_plugins' ),
+		array_keys( (array) get_site_option( 'active_sitewide_plugins', array() ) )
+	)
+) ) {
 	add_action( 'admin_notices', static function () {
 		if ( current_user_can( 'activate_plugins' ) ) {
-			echo '<div class="notice notice-warning"><p>' . esc_html__( 'Deactivate Yandex SmartCaptcha for WP 1.0.0 to use QuerCoder CAPTCHA for Yandex SmartCaptcha.', 'quercoder-captcha-for-yandex-smartcaptcha' ) . '</p></div>';
+			echo '<div class="notice notice-warning"><p>' . esc_html__( 'Deactivate the previous installation of this plugin to use Spam Protection with Yandex SmartCaptcha.', 'spam-protection-with-yandex-smartcaptcha' ) . '</p></div>';
 		}
 	} );
 	return;
 }
 
-const VERSION = '1.1.0';
-const SLUG = 'quercoder-captcha-for-yandex-smartcaptcha';
+const VERSION = '1.0.0';
+const SLUG = 'spam-protection-with-yandex-smartcaptcha';
 const OPTION = 'qc_yandex_smartcaptcha_keys';
 const PLUGIN_FILE = __FILE__;
 const FIELD_TYPE = 'qc_smartcaptcha';

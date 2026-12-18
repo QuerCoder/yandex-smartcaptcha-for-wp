@@ -8,32 +8,32 @@ msgstr ""
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"POT-Creation-Date: 2026-12-18T18:55:05+00:00\n"
-"Project-Id-Version: QuerCoder CAPTCHA for Yandex SmartCaptcha 1.1.0\n"
-"X-Domain: quercoder-captcha-for-yandex-smartcaptcha\n"
+"POT-Creation-Date: 2026-12-18T19:05:34+00:00\n"
+"Project-Id-Version: Spam Protection with Yandex SmartCaptcha 1.0.0\n"
+"X-Domain: spam-protection-with-yandex-smartcaptcha\n"
 
 #. Plugin Name of the plugin
-#: quercoder-captcha-for-yandex-smartcaptcha.php:3
-msgid "QuerCoder CAPTCHA for Yandex SmartCaptcha"
+#: spam-protection-with-yandex-smartcaptcha.php:3
+msgid "Spam Protection with Yandex SmartCaptcha"
 msgstr ""
 
 #. Plugin URI of the plugin
-#: quercoder-captcha-for-yandex-smartcaptcha.php:4
+#: spam-protection-with-yandex-smartcaptcha.php:4
 msgid "https://github.com/QuerCoder/yandex-smartcaptcha-for-wp"
 msgstr ""
 
 #. Description of the plugin
-#: quercoder-captcha-for-yandex-smartcaptcha.php:5
-msgid "Adds Yandex SmartCaptcha to Contact Form 7, Elementor Pro, WPForms, Fluent Forms, and Ninja Forms."
+#: spam-protection-with-yandex-smartcaptcha.php:5
+msgid "Protect WordPress forms with Yandex SmartCaptcha."
 msgstr ""
 
 #. Author of the plugin
-#: quercoder-captcha-for-yandex-smartcaptcha.php:9
+#: spam-protection-with-yandex-smartcaptcha.php:9
 msgid "QuerCoder"
 msgstr ""
 
 #. Author URI of the plugin
-#: quercoder-captcha-for-yandex-smartcaptcha.php:10
+#: spam-protection-with-yandex-smartcaptcha.php:10
 msgid "https://github.com/QuerCoder"
 msgstr ""
 
@@ -109,6 +109,6 @@ msgstr ""
 msgid "Enable JavaScript to complete SmartCaptcha."
 msgstr ""
 
-#: quercoder-captcha-for-yandex-smartcaptcha.php:28
-msgid "Deactivate Yandex SmartCaptcha for WP 1.0.0 to use QuerCoder CAPTCHA for Yandex SmartCaptcha."
+#: spam-protection-with-yandex-smartcaptcha.php:38
+msgid "Deactivate the previous installation of this plugin to use Spam Protection with Yandex SmartCaptcha."
 msgstr ""
